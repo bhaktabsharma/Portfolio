@@ -126,7 +126,7 @@
   }
 
   /* ------------------------------------------------------------ nav */
-  const NAV_MAP = { hero: 'hero', about: 'about', expertise: 'expertise', tools: 'expertise', projects: 'projects', writeups: 'writeups', tryhackme: 'tryhackme', github: 'github', certifications: 'certifications', contact: 'contact' };
+  const NAV_MAP = { hero: 'hero', about: 'about', expertise: 'expertise', tools: 'expertise', projects: 'projects', livesites: 'livesites', writeups: 'writeups', tryhackme: 'tryhackme', github: 'github', certifications: 'certifications', contact: 'contact' };
   const sectionEls = Object.keys(NAV_MAP).map((id) => document.getElementById(id)).filter(Boolean);
   let currentNav = '';
 
