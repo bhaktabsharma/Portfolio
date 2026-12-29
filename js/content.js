@@ -24,7 +24,7 @@ window.SITE = {
   ],
   "cacheMinutes": 30,
   "pageSize": 8,
-  "snapshotDate": "2026-11-11"
+  "snapshotDate": "2026-12-29"
  },
  "thm": {
   "username": "bhaktabsharma",
@@ -2246,7 +2246,7 @@ window.SITE = {
    "name": "Faultline-Web-Security-Labs",
    "lang": "JavaScript",
    "dot": "#f1e05a",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "desc": "Faultline — 36 self-hosted web application vulnerability labs across easy, medium, and hard difficulty. Zero cloud dependency, dark/light mode, runs entirely on localhost.",
    "features": [
@@ -2474,8 +2474,8 @@ window.SITE = {
   },
   "xsslab": {
    "name": "XSS-Bugs-Lab",
-   "lang": "JavaScript",
-   "dot": "#f1e05a",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
    "stars": 0,
    "forks": 0,
    "desc": "XSS practice lab — 72 labs across reflected, stored, and DOM-based XSS in deliberately vulnerable React, Vue, and Next.js environments with SQLite-backed progress tracking.",
@@ -2506,6 +2506,123 @@ window.SITE = {
     "SQLite",
     "XSS"
    ],
+   "state": "public",
+   "aliases": []
+  },
+  "codeforge": {
+   "name": "codeforge",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Free browser-based coding and defensive security learning platform with a Monaco editor, step-through Python visualizer, quizzes, challenges, and security exercises.",
+   "github": "https://github.com/bhaktabsharma/codeforge",
+   "demo": "https://bhaktabsharma.github.io/codeforge/",
+   "tags": ["TypeScript", "Monaco", "Learning Platform", "Defensive Security", "GitHub Pages"],
+   "state": "in-development",
+   "aliases": []
+  },
+  "obsydra": {
+   "name": "obsydra",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Source-aware passive OSINT workstation bringing collection, evidence verification, relationship graphs, timelines, media analysis, and reporting into one workspace.",
+   "github": "https://github.com/bhaktabsharma/obsydra",
+   "demo": "https://bhaktabsharma.github.io/obsydra/",
+   "tags": ["TypeScript", "React", "OSINT", "FastAPI", "Investigation"],
+   "state": "public",
+   "aliases": []
+  },
+  "linuxforge": {
+   "name": "linuxforge",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Frontend-only simulated Linux practice environment with 67 lessons (Phases 00–14), quizzes, 3 missions, pipes, redirects, and saved progress.",
+   "github": "https://github.com/bhaktabsharma/linuxforge",
+   "demo": "https://bhaktabsharma.github.io/linuxforge/",
+   "tags": ["TypeScript", "Linux", "Interactive Learning", "Simulator"],
+   "state": "in-development",
+   "aliases": []
+  },
+  "netacademy": {
+   "name": "netacademy",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Self-paced interactive computer networking curriculum with 41 modules, quizzes, subnetting tools, and terminal practice.",
+   "github": "https://github.com/bhaktabsharma/netacademy",
+   "demo": "https://bhaktabsharma.github.io/netacademy/",
+   "tags": ["TypeScript", "Networking", "Interactive Learning", "GitHub Pages"],
+   "state": "public",
+   "aliases": []
+  },
+  "blacktrace": {
+   "name": "blacktrace",
+   "lang": "GDScript",
+   "dot": "#355570",
+   "stars": 0,
+   "forks": 0,
+   "desc": "First-person cyber-investigation and Linux hacking game built in Godot 4.4 across four city districts with 12 story contracts.",
+   "github": "https://github.com/bhaktabsharma/blacktrace",
+   "demo": "https://bhaktabsharma.github.io/blacktrace/",
+   "tags": ["Godot 4.4", "GDScript", "Cyber Investigation", "Web Game"],
+   "state": "public",
+   "aliases": []
+  },
+  "payloadsarsenal": {
+   "name": "PayloadsArsenal",
+   "lang": "HTML",
+   "dot": "#e34c26",
+   "stars": 1,
+   "forks": 0,
+   "desc": "Offline browser-based payload reference toolkit for web application security testing and bug bounty hunting.",
+   "github": "https://github.com/bhaktabsharma/PayloadsArsenal",
+   "demo": "https://bhaktabsharma.github.io/PayloadsArsenal/",
+   "tags": ["HTML", "Payloads", "Bug Bounty", "Web Security"],
+   "state": "public",
+   "aliases": []
+  },
+  "bugbountyarsenal": {
+   "name": "BugBountyArsenal",
+   "lang": "Shell",
+   "dot": "#89e051",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Lightweight browser-based web security analysis toolkit covering HTTP, headers, JWT, APIs, JS/HTML, and reporting.",
+   "github": "https://github.com/bhaktabsharma/BugBountyArsenal",
+   "demo": "https://bhaktabsharma.github.io/BugBountyArsenal/",
+   "tags": ["Bug Bounty", "HTTP", "JWT", "APIs", "Web Workbench"],
+   "state": "public",
+   "aliases": []
+  },
+  "hashhunter": {
+   "name": "HashHunter",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Local-first, browser-based hash analysis, password security, and cryptography toolkit for bug bounty, pentesting, and DFIR.",
+   "github": "https://github.com/bhaktabsharma/HashHunter",
+   "demo": "https://bhaktabsharma.github.io/HashHunter/",
+   "tags": ["TypeScript", "Cryptography", "Hash Analysis", "DFIR"],
+   "state": "public",
+   "aliases": []
+  },
+  "forensicsocarsenal": {
+   "name": "ForensicSocArsenal",
+   "lang": "TypeScript",
+   "dot": "#3178c6",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Browser-only DFIR and SOC investigation platform with 68 working tools for hashes, logs, email/phishing, artifacts, cases, and reporting.",
+   "github": "https://github.com/bhaktabsharma/ForensicSocArsenal",
+   "demo": "https://bhaktabsharma.github.io/ForensicSocArsenal/",
+   "tags": ["TypeScript", "DFIR", "SOC", "Offline-first"],
    "state": "public",
    "aliases": []
   }

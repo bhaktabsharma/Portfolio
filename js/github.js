@@ -36,7 +36,7 @@
   Object.entries(SITE.repos || {}).forEach(([id, r]) => {
     [r.name].concat(r.aliases || []).forEach((n) => { curated[n.toLowerCase()] = { id, rec: r }; });
   });
-  const colors = { JavaScript: '#f1e05a', TypeScript: '#3178c6', Python: '#3572A5', Shell: '#89e051', HTML: '#e34c26', CSS: '#563d7c', Go: '#00ADD8', Java: '#b07219', 'C++': '#f34b7d', C: '#555555', PHP: '#4F5D95', Ruby: '#701516', Rust: '#dea584', Jupyter: '#DA5B0B' };
+  const colors = { JavaScript: '#f1e05a', TypeScript: '#3178c6', Python: '#3572A5', Shell: '#89e051', HTML: '#e34c26', CSS: '#563d7c', Go: '#00ADD8', Java: '#b07219', 'C++': '#f34b7d', C: '#555555', 'C#': '#178600', PHP: '#4F5D95', Ruby: '#701516', Rust: '#dea584', Jupyter: '#DA5B0B', GDScript: '#355570', EJS: '#a91e50' };
   Object.values(SITE.repos || {}).forEach((r) => { if (r.lang && r.dot) colors[r.lang] = r.dot; });
   const colorOf = (l) => colors[l] || '#8a8178';
 

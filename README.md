@@ -22,7 +22,9 @@ The site is plain HTML, CSS and JavaScript. There is no framework, no build step
 - Hero with an interactive terminal identity card (`whoami`, `skills`, `projects`, `contact`, `help`, `clear`).
 - Five interactive expertise "doors" and one compact **Education & journey** timeline with resume buttons (view, PDF, plain text).
 - Searchable tool catalogue: **38 tools** in six categories (including those from the Jr Penetration Tester and SOC Level 1 paths), each with a summary, the writeups and projects that mention it, and a link to its official documentation. No skill percentages.
-- **8 projects** with category filters, a featured Bug Bounty Recon Engine layout, status labels, GitHub buttons and live demo buttons where a demo exists.
+- **Live Sites section**: 9 browser-based security tools, learning platforms and investigation apps deployed on GitHub Pages (Bug Bounty Arsenal, Hash Hunter, Forensic Arsenal, Payloads Arsenal, CODEFORGE, OBSYDRA, ReconQL, LinuxForge and BLACKTRACE).
+- **Top bar lab profiles**: compact logo-only links directly to CyLab Academy, Pwnbox, Root-Me, LabEx, Hack The Box, Hack Smarter and TryHackMe profiles.
+- **8 featured projects** with category filters, a featured Bug Bounty Recon Engine layout, status labels, GitHub buttons and live demo buttons where a demo exists.
 - **6 CTF writeups** and **12 TryHackMe room notes** shown in dialogs, plus an expandable list of **60 more rooms** from the completed learning paths.
 - TryHackMe profile snapshot (manually maintained, with a visible "last verified" date).
 - Live GitHub repository section with language filters, a forks toggle, caching and a saved-snapshot fallback.
@@ -89,7 +91,7 @@ The Bug Bounty Recon Engine card lists what its README documents: subdomain enum
 - Featured projects first (set in `SITE.github.featured`), then a recently updated list with language filters. Forks are hidden by default and a toggle shows them.
 - Results are cached in `localStorage` for 30 minutes (`SITE.github.cacheMinutes`) to stay within GitHub's anonymous limit of 60 requests per hour per IP.
 - While loading, the page shows the saved snapshot with a loading status. If GitHub fails, is rate limited or returns something unexpected, the snapshot stays on screen and the status line says why. Older cached data is used first when available and is labelled with its date.
-- The snapshot numbers (stars and forks) were checked against the public repository pages on 2026-11-11. Update `stars`, `forks` and `snapshotDate` in `js/content.js` now and then.
+- The snapshot numbers (stars, forks and repository list) were checked against the public GitHub API on 2026-12-29 (40 public repositories: 36 non-fork, 4 forks). Update `stars`, `forks` and `snapshotDate` in `js/content.js` now and then.
 - The browser console may show one failed request when GitHub is rate limited. That is the browser reporting GitHub's HTTP 403 and is expected.
 
 ## Run locally
