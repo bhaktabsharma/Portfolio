@@ -29,29 +29,61 @@ window.SITE = {
  "thm": {
   "username": "bhaktabsharma",
   "profileUrl": "https://tryhackme.com/p/bhaktabsharma",
-  "lastVerified": "2026-11-11",
+  "lastVerified": "2026-12-29",
   "source": "manual",
   "stats": [
    {
-    "label": "Global rank",
+    "label": "Capability score",
+    "value": 61
+   },
+   {
+    "label": "Highest league",
+    "value": "Platinum"
+   },
+   {
+    "label": "Ranking",
     "value": 1,
     "prefix": "Top ",
     "suffix": "%"
    },
    {
-    "label": "Rooms done",
-    "value": 200,
-    "suffix": "+"
-   },
-   {
-    "label": "Day streak",
-    "value": 250,
-    "suffix": "+"
-   },
-   {
-    "label": "Paths completed",
-    "value": 2
+    "label": "Highest streak",
+    "value": 349,
+    "suffix": "d"
    }
+  ],
+  "yearlyActivity": "5,620 events in 2026",
+  "topTools": [
+   "Splunk",
+   "ffuf",
+   "Autopsy",
+   "Burp Suite",
+   "Nessus",
+   "Gobuster",
+   "Redline",
+   "John the Ripper"
+  ],
+  "badges": [
+   { "name": "Advent of Cyber 4", "icon": "assets/badges/adventofcyber4.png" },
+   { "name": "First Mobile Quiz", "icon": "assets/badges/first-mobile-quiz.png" },
+   { "name": "SQL Slayer", "icon": "assets/badges/sql-slayer.svg" },
+   { "name": "180 Day Streak", "icon": "assets/badges/streak180.svg" },
+   { "name": "Network Hog", "icon": "assets/badges/network-hog.svg" },
+   { "name": "Logging Legend", "icon": "assets/badges/logging-legend.svg" },
+   { "name": "Linux PrivEsc", "icon": "assets/badges/linuxprivesc.svg" },
+   { "name": "Session Held", "icon": "assets/badges/session-held.png" },
+   { "name": "90 Day Streak", "icon": "assets/badges/streak90.svg" },
+   { "name": "30 Day Streak", "icon": "assets/badges/streak30.svg" },
+   { "name": "Cyber Ready", "icon": "assets/badges/cyber-ready.svg" },
+   { "name": "Ice", "icon": "assets/badges/ice.svg" },
+   { "name": "Blue", "icon": "assets/badges/blue.svg" },
+   { "name": "World Wide Web", "icon": "assets/badges/world-wide-web.svg" },
+   { "name": "Webbed", "icon": "assets/badges/webbed.png" },
+   { "name": "Hash Cracker", "icon": "assets/badges/hashcracker.png" },
+   { "name": "OhSINT", "icon": "assets/badges/ohsint.png" },
+   { "name": "7 Day Streak", "icon": "assets/badges/streak7.svg" },
+   { "name": "First Four", "icon": "assets/badges/firstfour.png" },
+   { "name": "cat linux.txt", "icon": "assets/badges/linux.svg" }
   ],
   "paths": [
    {

@@ -22,8 +22,9 @@ The site is plain HTML, CSS and JavaScript. There is no framework, no build step
 - Hero with an interactive terminal identity card (`whoami`, `skills`, `projects`, `contact`, `help`, `clear`).
 - Five interactive expertise "doors" and one compact **Education & journey** timeline with resume buttons (view, PDF, plain text).
 - Searchable tool catalogue: **38 tools** in six categories (including those from the Jr Penetration Tester and SOC Level 1 paths), each with a summary, the writeups and projects that mention it, and a link to its official documentation. No skill percentages.
-- **Live Sites section**: 9 browser-based security tools, learning platforms and investigation apps deployed on GitHub Pages (Bug Bounty Arsenal, Hash Hunter, Forensic Arsenal, Payloads Arsenal, CODEFORGE, OBSYDRA, ReconQL, LinuxForge and BLACKTRACE).
-- **Top bar lab profiles**: compact logo-only links directly to CyLab Academy, Pwnbox, Root-Me, LabEx, Hack The Box, Hack Smarter and TryHackMe profiles.
+- **Live Sites section**: 14 browser-based security tools, learning platforms and investigation apps deployed on GitHub Pages (Bug Bounty Arsenal, Hash Hunter, Forensic Arsenal, Payloads Arsenal, CODEFORGE, OBSYDRA, ReconQL, LinuxForge, BLACKTRACE, NetAcademy, Crawlspace, CaseFile, Caesar Cipher Lab and HashForge).
+- **Top bar lab profiles**: transparent strip with logo-only links directly to CyLab Academy, Pwnbox, Root-Me, LabEx, Hack The Box, Hack Smarter and TryHackMe profiles.
+- **TryHackMe ability card & 20 badges**: Capability score 61, Platinum league, Top 1% ranking, 349-day highest streak, top tools, yearly activity and 20 earned badges with logos.
 - **8 featured projects** with category filters, a featured Bug Bounty Recon Engine layout, status labels, GitHub buttons and live demo buttons where a demo exists.
 - **6 CTF writeups** and **12 TryHackMe room notes** shown in dialogs, plus an expandable list of **60 more rooms** from the completed learning paths.
 - TryHackMe profile snapshot (manually maintained, with a visible "last verified" date).

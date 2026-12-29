@@ -399,14 +399,30 @@
     if (!t) return;
     const stats = $('#thmStats');
     if (stats && t.stats) {
-      stats.innerHTML = t.stats.map((s) => '<div><dt>' + esc(s.label) + '</dt><dd data-count="' + esc(s.value) + '"' +
-        (s.prefix ? ' data-prefix="' + esc(s.prefix) + '"' : '') + (s.suffix ? ' data-suffix="' + esc(s.suffix) + '"' : '') + '>' +
-        esc((s.prefix || '') + s.value + (s.suffix || '')) + '</dd></div>').join('');
+      stats.innerHTML = t.stats.map((s) => {
+        const isNum = typeof s.value === 'number';
+        const attr = isNum ? ' data-count="' + esc(s.value) + '"' + (s.prefix ? ' data-prefix="' + esc(s.prefix) + '"' : '') + (s.suffix ? ' data-suffix="' + esc(s.suffix) + '"' : '') : '';
+        return '<div><dt>' + esc(s.label) + '</dt><dd' + attr + '>' + esc((s.prefix || '') + s.value + (s.suffix || '')) + '</dd></div>';
+      }).join('');
     }
     const paths = $('#thmPaths');
     if (paths && t.paths) {
       paths.innerHTML = t.paths.map((p) => '<li class="path path--' + (p.state === 'done' ? 'done' : 'wip') + '"><span class="path__mark" aria-hidden="true"></span><span class="path__name">' +
         esc(p.name) + '</span><span class="path__state">' + (p.state === 'done' ? 'Completed' : 'In progress') + '</span></li>').join('');
+    }
+    const badges = $('#thmBadges');
+    if (badges && t.badges && t.badges.length) {
+      badges.innerHTML = t.badges.map((b) => '<li class="tbadge" title="' + esc(b.name) + '"><span class="tbadge__icon"><img src="' + esc(b.icon) + '" alt="' + esc(b.name) + ' badge" width="52" height="52" loading="lazy" decoding="async"></span><span class="tbadge__name">' + esc(b.name) + '</span></li>').join('');
+      const bcount = $('#thmBadgeCount');
+      if (bcount) bcount.textContent = t.badges.length + ' badges earned';
+    }
+    const tools = $('#thmTools');
+    if (tools && t.topTools && t.topTools.length) {
+      tools.innerHTML = '<li class="thm-tools__label">Top tools</li>' + t.topTools.map((tool) => '<li>' + esc(tool) + '</li>').join('');
+    }
+    const act = $('#thmActivity');
+    if (act && t.yearlyActivity) {
+      act.innerHTML = 'Yearly activity: <b>' + esc(t.yearlyActivity) + '</b>';
     }
     const v = $('#thmVerified');
     if (v && t.lastVerified) { v.setAttribute('datetime', t.lastVerified); v.textContent = fmtDate(t.lastVerified); }
