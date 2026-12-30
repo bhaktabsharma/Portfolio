@@ -74,7 +74,7 @@ PRACTICAL ACHIEVEMENTS
 -   progress: Red Teaming and Cyber Defence.
 - Published 6 detailed CTF writeups (Blue, Internal Windows, Memory Forensics, Pickle Rick,
 -   PCAP Analysis, AD Penetration) and 12 TryHackMe room notes on the portfolio site.
-- Published 36 public open-source security tools, interactive learning platforms and practice labs on GitHub (40 repositories including forks).
+- Published 37 public open-source security tools, interactive learning platforms and practice labs on GitHub (41 repositories including forks).
 
 CERTIFICATIONS
 NVH Digital Forensic (3-month program), Grade A+

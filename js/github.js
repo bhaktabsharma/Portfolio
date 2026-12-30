@@ -27,9 +27,11 @@
   const barEl = $('#ghBar');
   const keyEl = $('#ghKey');
 
-  const CACHE_KEY = 'bs-gh-v1';
+  const CACHE_KEY = 'bs-gh-v2';
   const TTL = (cfg.cacheMinutes || 30) * 60000;
   const PAGE = cfg.pageSize || 8;
+  const excluded = new Set((cfg.exclude || []).map((n) => n.toLowerCase()));
+  const isExcluded = (r) => !r || excluded.has(String(r.name || '').toLowerCase());
 
   // curated repositories from js/content.js, matched by current name or an old (renamed) name
   const curated = {};
@@ -95,7 +97,7 @@
       if (!res.ok) throw Object.assign(new Error('HTTP ' + res.status), { kind: 'http', status: res.status });
       const json = await res.json();
       if (!Array.isArray(json)) throw Object.assign(new Error('unexpected response'), { kind: 'shape' });
-      return json.map(slim).sort((a, b) => new Date(b.updated) - new Date(a.updated));
+      return json.map(slim).filter((r) => !isExcluded(r)).sort((a, b) => new Date(b.updated) - new Date(a.updated));
     } catch (e) {
       if (e.kind) throw e;
       throw Object.assign(e, { kind: e.name === 'AbortError' ? 'timeout' : 'network' });
@@ -128,11 +130,11 @@
   }
 
   function filtered() {
-    return (repos || []).filter((r) => (showForks || !r.fork) && (lang === 'all' || r.language === lang));
+    return (repos || []).filter((r) => !isExcluded(r) && (showForks || !r.fork) && (lang === 'all' || r.language === lang));
   }
 
   function renderChips() {
-    const base = (repos || []).filter((r) => showForks || !r.fork);
+    const base = (repos || []).filter((r) => !isExcluded(r) && (showForks || !r.fork));
     const tally = {};
     base.forEach((r) => { const l = r.language || 'Other'; tally[l] = (tally[l] || 0) + 1; });
     const langs = Object.keys(tally).sort((a, b) => tally[b] - tally[a]);
@@ -148,7 +150,7 @@
   function renderLangBar() {
     if (!barEl || !keyEl) return;
     const tally = {};
-    repos.filter((r) => !r.fork).forEach((r) => { if (r.language) tally[r.language] = (tally[r.language] || 0) + 1; });
+    repos.filter((r) => !isExcluded(r) && !r.fork).forEach((r) => { if (r.language) tally[r.language] = (tally[r.language] || 0) + 1; });
     const langs = Object.keys(tally).sort((a, b) => tally[b] - tally[a]);
     if (!langs.length) return;
     barEl.setAttribute('aria-label', 'Languages across public repositories: ' + langs.map((l) => l + ' ' + tally[l]).join(', '));

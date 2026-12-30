@@ -18,13 +18,20 @@ window.SITE = {
   "allRepos": "https://github.com/bhaktabsharma?tab=repositories",
   "api": "https://api.github.com/users/bhaktabsharma/repos?sort=updated&per_page=100",
   "featured": [
-   "BugBounty-Recon-Engine",
+   "obsydra",
+   "codeforge",
+   "blacktrace"
+  ],
+  "exclude": [
+   "Crawlspace-Attack-Surface",
+   "CaseFile",
    "ReconForge",
-   "SQL-INJECTION-LAB"
+   "Automated-Recon-Enumeration-Toolkit",
+   "Attack-Surface-Candidates-Discovery"
   ],
   "cacheMinutes": 30,
   "pageSize": 8,
-  "snapshotDate": "2026-12-29"
+  "snapshotDate": "2026-12-30"
  },
  "thm": {
   "username": "bhaktabsharma",
@@ -2389,121 +2396,6 @@ window.SITE = {
    ],
    "demo": "https://bhaktabsharma.github.io/ReconQL-Passive-Recon-Console/"
   },
-  "reconkit": {
-   "name": "ReconForge",
-   "lang": "Python",
-   "dot": "#3572A5",
-   "stars": 0,
-   "forks": 0,
-   "desc": "Modular automated recon framework v2.0 for authorised testing and lab practice. 6 active modules: DNS enumeration, multi-threaded port scanning, subdomain brute-force (+ passive via crt.sh), web fingerprinting with 25+ tech signatures, WHOIS/ASN, and banner grabbing with CVE hints. Outputs a dark-theme HTML report after every scan.",
-   "features": [
-    {
-     "text": "<strong>DNS Enumeration</strong> — A, MX, NS, TXT, CNAME, SRV, DNSSEC, AXFR zone transfer."
-    },
-    {
-     "text": "<strong>Port Scanner</strong> — multi-threaded TCP + UDP · nmap integration · stealth mode · CVE hints."
-    },
-    {
-     "text": "<strong>Subdomain BF + Passive</strong> — wordlist + crt.sh + Wayback Machine sources merged and deduplicated."
-    },
-    {
-     "text": "<strong>HTML Report</strong> — dark-theme report: ports, CVE hints, subdomains, tech stack, endpoint breakdown."
-    }
-   ],
-   "code": {
-    "label": "python3 main.py -t target --ports 1-65535",
-    "body": "<span class=\"cmd\">python3 main.py -t 10.10.x.x --ports 1-65535 --threads 300</span>\n<span class=\"hi\">[+] Open: 22/ssh  80/http  445/smb</span>\n<span class=\"warn\">[CVE] Apache 2.4.18 → CVE-2017-7679</span>\n<span class=\"hi\">[✓] Report: recon_10_10_x_x_20260519.html</span>"
-   },
-   "github": "https://github.com/bhaktabsharma/ReconForge",
-   "tags": [
-    "Python",
-    "DNS",
-    "Port Scanner",
-    "Subdomain",
-    "Recon",
-    "HTML Report",
-    "Pentesting"
-   ],
-   "state": "public",
-   "aliases": [
-    "Automated-Recon-Enumeration-Toolkit"
-   ]
-  },
-  "crawlspace": {
-   "name": "Crawlspace-Attack-Surface",
-   "lang": "HTML",
-   "dot": "#e34c26",
-   "stars": 0,
-   "forks": 0,
-   "desc": "Crawlspace — attack-surface discovery taxonomy and query generator. 13 groups, 72 categories of testable vulnerability classes, each paired with a ready-made dorking query.",
-   "features": [
-    {
-     "text": "<strong>72 Categories</strong> — across 13 attack-surface groups."
-    },
-    {
-     "text": "<strong>Query Generator</strong> — built into every category."
-    },
-    {
-     "text": "<strong>Dependency-Free</strong> — single static page."
-    },
-    {
-     "text": "<strong>Recon Checklist</strong> — run methodically per target."
-    }
-   ],
-   "code": {
-    "label": "static site — no install",
-    "body": "<span class=\"hi\">[✓] 13 groups · 72 categories loaded</span>\n<span class=\"cmd\">select: \"IDOR candidates\"</span>\n<span class=\"hi\">→ dork query generated</span>"
-   },
-   "github": "https://github.com/bhaktabsharma/Crawlspace-Attack-Surface",
-   "tags": [
-    "HTML5",
-    "JavaScript",
-    "Recon",
-    "Bug Bounty",
-    "Static Site"
-   ],
-   "state": "public",
-   "aliases": [
-    "Attack-Surface-Candidates-Discovery"
-   ],
-   "demo": "https://bhaktabsharma.github.io/Crawlspace-Attack-Surface/"
-  },
-  "casefile": {
-   "name": "CaseFile",
-   "lang": "JavaScript",
-   "dot": "#f1e05a",
-   "stars": 0,
-   "forks": 0,
-   "desc": "Personal security knowledgebase and wiki — 979 topics across 16 categories, 56 full methodology write-ups and growing. Built for fast recall mid-lab.",
-   "features": [
-    {
-     "text": "<strong>979 Topics</strong> — across 16 categories."
-    },
-    {
-     "text": "<strong>56 Write-Ups</strong> — full methodology, growing."
-    },
-    {
-     "text": "<strong>Built for Recall</strong> — fast search during live work."
-    },
-    {
-     "text": "<strong>Personal Reference</strong> — curated, not a public mirror."
-    }
-   ],
-   "code": {
-    "label": "static site — no install",
-    "body": "<span class=\"hi\">[✓] 979 topics indexed · 16 categories</span>\n<span class=\"cmd\">search: \"kerberoasting\"</span>\n<span class=\"hi\">→ 1 write-up match found</span>"
-   },
-   "github": "https://github.com/bhaktabsharma/CaseFile",
-   "tags": [
-    "JavaScript",
-    "Knowledgebase",
-    "Documentation",
-    "Static Site"
-   ],
-   "state": "public",
-   "aliases": [],
-   "demo": "https://bhaktabsharma.github.io/CaseFile/"
-  },
   "xsslab": {
    "name": "XSS-Bugs-Lab",
    "lang": "TypeScript",
@@ -2655,6 +2547,30 @@ window.SITE = {
    "github": "https://github.com/bhaktabsharma/ForensicSocArsenal",
    "demo": "https://bhaktabsharma.github.io/ForensicSocArsenal/",
    "tags": ["TypeScript", "DFIR", "SOC", "Offline-first"],
+   "state": "public",
+   "aliases": []
+  },
+  "authseclabs": {
+   "name": "authentication-security-labs",
+   "lang": "JavaScript",
+   "dot": "#f1e05a",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Authentication Security Labs — hands-on practice covering authentication flaws, session handling, and bypass testing.",
+   "github": "https://github.com/bhaktabsharma/authentication-security-labs",
+   "tags": ["JavaScript", "Authentication", "Web Security", "Labs"],
+   "state": "public",
+   "aliases": []
+  },
+  "bizlogiclabs": {
+   "name": "Business-Logic-Security-Labs",
+   "lang": "JavaScript",
+   "dot": "#f1e05a",
+   "stars": 0,
+   "forks": 0,
+   "desc": "Business logic vulnerability practice labs for web application security testing.",
+   "github": "https://github.com/bhaktabsharma/Business-Logic-Security-Labs",
+   "tags": ["JavaScript", "Business Logic", "Web Security", "Labs"],
    "state": "public",
    "aliases": []
   }
